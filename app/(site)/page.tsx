@@ -3,7 +3,7 @@ import { LeadForm } from '@/components/LeadForm';
 import { QuickForm } from '@/components/QuickForm';
 import { FooterWave, ReserveContour, ReserveWave, Sections } from '@/components/Sections';
 import { SiteEffects } from '@/components/SiteEffects';
-import { WHATSAPP, WHATSAPP_DISPLAY } from '@/lib/site';
+import { EMAIL, WHATSAPP, WHATSAPP_DISPLAY } from '@/lib/site';
 
 export default function Home() {
   return (
@@ -39,7 +39,7 @@ export default function Home() {
             <ul className="perks rv">
               <li>Best rate when you book with us directly</li>
               <li>No payment now; nothing is charged online</li>
-              <li>Prefer to talk? <a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noopener">WhatsApp {WHATSAPP_DISPLAY}</a></li>
+              <li>Prefer to talk? <a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noopener">WhatsApp {WHATSAPP_DISPLAY}</a> or write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
             </ul>
             <img className="rv" src="/media/crown-mark.png" alt="" />
           </div>
@@ -60,7 +60,7 @@ export default function Home() {
               <ul>
                 <li><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noopener">WhatsApp {WHATSAPP_DISPLAY}</a></li>
                 <li><a href={`tel:+${WHATSAPP}`}>Call {WHATSAPP_DISPLAY}</a></li>
-                <li>stay@theregalinn.in</li>
+                <li><a href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
                 <li>Front desk, 24 hours</li>
               </ul>
             </div>

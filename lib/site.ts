@@ -1,6 +1,7 @@
 /** The front desk's WhatsApp number, digits only (country code first). */
 export const WHATSAPP = '919310759125';
 export const WHATSAPP_DISPLAY = '+91 93107 59125';
+export const EMAIL = 'sales@theregalinn.com';
 
 export const ROOMS = ['Luxury Room', 'Executive Room', 'Mudhouse Duplex', 'Family Room with Bunk Beds'] as const;
 export const ANY_ROOM = 'Not sure yet';
