@@ -92,7 +92,7 @@ picture{display:contents}
 .rooms{background:var(--green);color:var(--ivory);padding:clamp(6rem,11vw,10rem) 0}
 .rooms-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3.5rem}
 .rooms-head p{max-width:380px;color:rgba(245,240,229,.68)}
-.room-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}
+.room-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6rem}
 .room .ph{overflow:hidden;aspect-ratio:4/5;background:var(--green-2)}
 .room .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.8s var(--ease)}
 .room:hover .ph img{transform:scale(1.045)}
@@ -190,8 +190,6 @@ footer .bot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;p
   .house .wrap,.journey .wrap,.reserve .wrap,.day-grid{grid-template-columns:1fr}
   .day-grid .two{margin-top:0}
   .room-row{grid-template-columns:1fr 1fr}
-  .room:first-child{grid-column:1/-1}
-  .room:first-child .ph{aspect-ratio:16/10}
   .rooms-head{flex-direction:column;align-items:start}
   .keyband{grid-template-columns:1fr}
   .keyband img{order:0;height:auto;aspect-ratio:16/10}
@@ -270,10 +268,9 @@ footer .wv path{fill:#06130d}
 
 /* rooms: palace-window arches, staggered */
 .room-row{gap:clamp(1.2rem,2.4vw,2.4rem);align-items:start}
-.room:nth-child(2){margin-top:5rem}
-.room:nth-child(3){margin-top:2.2rem}
+.room:nth-child(even){margin-top:4rem}
 .room .ph{border-radius:999px 999px var(--r-lg) var(--r-lg);aspect-ratio:3/4;box-shadow:0 40px 70px -40px rgba(0,0,0,.8)}
-.room h3{font-size:2.1rem;margin-top:1.5rem;text-align:center}
+.room h3{font-size:clamp(1.6rem,2vw,2rem);margin-top:1.5rem;text-align:center}
 .room .meta{text-align:center;font-size:1.1rem}
 .room p{text-align:center;max-width:30ch;margin-inline:auto}
 .note{text-align:center}
@@ -298,8 +295,7 @@ footer .top{border-bottom-style:dashed}
 
 @media (max-width:900px){
   header.solid{margin:8px}
-  .room:nth-child(2),.room:nth-child(3){margin-top:0}
-  .room:first-child .ph{aspect-ratio:4/3}
+  .room:nth-child(even){margin-top:2.5rem}
   .keyband img{border-radius:0 0 var(--r-lg) var(--r-lg)}
   .book{border-radius:var(--r-lg)}
   .book .btn{border-radius:999px}
@@ -345,3 +341,4 @@ picture{display:contents}
   .lb-prev,.lb-next{top:auto;bottom:18px;transform:none;width:56px;height:56px}
   .lb-prev{left:calc(50% - 66px)}.lb-next{right:calc(50% - 66px)}
 }
+@media (max-width:600px){.room:nth-child(even){margin-top:0}}

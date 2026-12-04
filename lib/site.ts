@@ -2,7 +2,7 @@
 export const WHATSAPP = '919310759125';
 export const WHATSAPP_DISPLAY = '+91 93107 59125';
 
-export const ROOMS = ['The Regal Suite', 'Beas Room', 'Deodar Room'] as const;
+export const ROOMS = ['Luxury Room', 'Executive Room', 'Mudhouse Duplex', 'Family Room with Bunk Beds'] as const;
 export const ANY_ROOM = 'Not sure yet';
 export const GUESTS = ['2 adults', '1 adult', '2 adults, 1 child', 'Family of 4', 'Group (5+)'] as const;
 

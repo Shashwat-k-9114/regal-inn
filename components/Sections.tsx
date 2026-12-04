@@ -47,15 +47,18 @@ export function Sections() {
             <p className="rv">Warm timber, Kullu wool throws and wide windows. Every room faces the mountains; none face the road.</p>
           </div>
           <div className="room-row">
-            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.suite} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" /></div>
-              <h3>The Regal Suite</h3><div className="meta">Valley view · private balcony · king</div>
-              <p>A sitting room by the window, a deep bath, and a balcony that looks straight up at the snowline.</p></article>
-            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.deluxe} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" /></div>
-              <h3>Beas Room</h3><div className="meta">River side · king or twin</div>
-              <p>Fall asleep to the river; wake to orchards and the far ridge.</p></article>
-            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.loft} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" /></div>
-              <h3>Deodar Room</h3><div className="meta">Forest view · queen</div>
-              <p>Snug and cedar-scented: the best seat in the house for a snowfall.</p></article>
+            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.luxury} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 24vw" /></div>
+              <h3>Luxury Room</h3><div className="meta">Four-poster bed · pine &amp; chandelier</div>
+              <p>Our finest rooms: a carved four-poster under a chandelier, warm pine all round, and in some, a jacuzzi by the window.</p></article>
+            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.executive} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 24vw" /></div>
+              <h3>Executive Room</h3><div className="meta">King bed · valley window</div>
+              <p>Calm and well kept, with a wide window onto the hills and a sitting corner to watch them from.</p></article>
+            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.duplex} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 24vw" /></div>
+              <h3>Mudhouse Duplex</h3><div className="meta">Two levels · mud-plaster walls</div>
+              <p>Earthy mud-plastered walls and pine, with a wooden staircase up to a sleeping loft.</p></article>
+            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.family} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 24vw" /></div>
+              <h3>Family Room with Bunk Beds</h3><div className="meta">Double bed · bunks · mountain view</div>
+              <p>A double for the grown-ups and wooden bunks for the children, with snow peaks through the window.</p></article>
           </div>
           <Gallery />
         </div>
