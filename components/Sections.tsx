@@ -1,3 +1,7 @@
+import { PHOTOS } from '@/lib/photos';
+import { Gallery } from './Gallery';
+import { Pic } from './Pic';
+
 /* Static sections of the home page, rendered on the server. */
 
 export function Sections() {
@@ -29,8 +33,8 @@ export function Sections() {
             </div>
           </div>
           <figure className="rv">
-            <img src="/media/crown-cushion.jpg" alt="Gold crown set with emeralds and rubies on a green velvet cushion" />
-            <figcaption>The crown of the house, our emblem since the first guest.</figcaption>
+            <Pic ph={PHOTOS.exteriorSunset} sizes="(max-width:900px) 92vw, 500px" />
+            <figcaption>The Regal Inn at sunset, on the Left Bank road to Naggar.</figcaption>
           </figure>
         </div>
       </section>
@@ -43,17 +47,17 @@ export function Sections() {
             <p className="rv">Warm timber, Kullu wool throws and wide windows. Every room faces the mountains; none face the road.</p>
           </div>
           <div className="room-row">
-            <article className="room rv"><div className="ph"><picture><source type="image/webp" srcSet="/media/room-1-600.webp 600w, /media/room-1-900.webp 900w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" /><img src="/media/room-1-900.jpg" srcSet="/media/room-1-600.jpg 600w, /media/room-1-900.jpg 900w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" alt="Mountain lodge bedroom with a wide window" loading="lazy" decoding="async" /></picture></div>
+            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.suite} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" /></div>
               <h3>The Regal Suite</h3><div className="meta">Valley view · private balcony · king</div>
               <p>A sitting room by the window, a deep bath, and a balcony that looks straight up at the snowline.</p></article>
-            <article className="room rv"><div className="ph"><picture><source type="image/webp" srcSet="/media/room-2-600.webp 600w, /media/room-2-900.webp 900w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" /><img src="/media/room-2-900.jpg" srcSet="/media/room-2-600.jpg 600w, /media/room-2-900.jpg 900w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" alt="Calm bedroom with soft linen and a reading lamp" loading="lazy" decoding="async" /></picture></div>
+            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.deluxe} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" /></div>
               <h3>Beas Room</h3><div className="meta">River side · king or twin</div>
               <p>Fall asleep to the river; wake to orchards and the far ridge.</p></article>
-            <article className="room rv"><div className="ph"><picture><source type="image/webp" srcSet="/media/room-3-600.webp 600w, /media/room-3-900.webp 900w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" /><img src="/media/room-3-900.jpg" srcSet="/media/room-3-600.jpg 600w, /media/room-3-900.jpg 900w" sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" alt="Cosy bedroom with cedar-panelled walls" loading="lazy" decoding="async" /></picture></div>
+            <article className="room rv"><div className="ph"><Pic ph={PHOTOS.loft} sizes="(max-width:600px) 92vw, (max-width:900px) 46vw, 30vw" /></div>
               <h3>Deodar Room</h3><div className="meta">Forest view · queen</div>
               <p>Snug and cedar-scented: the best seat in the house for a snowfall.</p></article>
           </div>
-          <p className="note">Room photographs are stock images standing in for the hotel's own photography.</p>
+          <Gallery />
         </div>
       </section>
       <section className="keyband" id="key">
