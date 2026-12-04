@@ -20,7 +20,10 @@ export default function Home() {
         </div>
         <div className="hero-foot">
           <div className="wrap">
-            <p>A small, grand house on the Left Bank of the Beas, just outside Manali. Deodar at the windows, snow on the skyline, and a welcome as old as the valley.</p>
+            <figure className="hero-quote">
+              <blockquote><p>&ldquo;We believe hospitality is about making people feel at home, through genuine care, thoughtful details and the warmth of a welcome that stays with them.&rdquo;</p></blockquote>
+              <figcaption>The Suvin Hospitality Approach</figcaption>
+            </figure>
             <QuickForm />
           </div>
         </div>

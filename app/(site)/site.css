@@ -342,3 +342,15 @@ picture{display:contents}
   .lb-prev{left:calc(50% - 66px)}.lb-next{right:calc(50% - 66px)}
 }
 @media (max-width:600px){.room:nth-child(even){margin-top:0}}
+
+/* hero: the Suvin Hospitality quote */
+.hero-quote{max-width:500px;margin:0}
+.hero-quote blockquote p{max-width:none;font:italic 400 clamp(1.25rem,1.9vw,1.6rem)/1.4 var(--serif);color:rgba(245,240,229,.9);text-wrap:pretty}
+.hero-quote figcaption{display:flex;align-items:center;gap:.8rem;margin-top:1rem;font:400 .72rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--brass-hi)}
+.hero-quote figcaption::before{content:"";width:28px;height:1px;background:var(--brass)}
+.hero-quote figcaption{white-space:nowrap}
+@media (max-width:1180px){
+  .hero-foot .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .hero-quote{max-width:600px}
+}
+@media (min-width:901px) and (max-width:1180px){.hero-foot .book{justify-self:start}}
